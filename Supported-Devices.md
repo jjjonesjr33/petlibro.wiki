@@ -1,1 +1,0 @@
-# PetLibro Granary Smart Feeder (PLAF103)
