@@ -18,6 +18,7 @@ The current integration supports the following devices:
 - **PetLibro Granary Smart Feeder** (**PLAF103**)
 - **PetLibro Granary Smart Camera Feeder** (**PLAF203**)
 - **PetLibro One RFID Smart Feeder** (**PLAF301**)
+- **Polar Wet Food Feeder** (**PLAF109**)
 - **PetLibro Dockstream Smart Fountain** (**PLWF105**)
 - **PetLibro Dockstream RFID Smart Fountain** (**PLWF305**)
 
