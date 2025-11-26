@@ -16,6 +16,16 @@ This integration communicates with PetLibro's API to manage and monitor your dev
 - **Automated Feeding**: Manage and automate feeding schedules via Home Assistant.
 - **Customizable Settings**: Adjust device settings like light, sound, and feeding plans.
 
+### Account Integration
+#### Manage your Petlibro account directly within Home Assistant
+
+* View account information (email, username, region, subscription status)
+* Update profile details
+* Configure time zone and language preferences
+* Manage linked devices at the account level
+* Access support and diagnostic information
+* Options Flow in Home Assistant (⚙️ Configure button) for account settings
+
 ## Supported Devices
 
 The current integration supports the following devices:
