@@ -1,6 +1,16 @@
 # Petlibro Measurement Units  
+### Author
+[![FeliGoblin][FeliGoblinbadge]][FeliGoblinlink] [![Developers][developersbadge]][developerslink] 
+
+[FeliGoblinlink]: https://github.com/FeliGoblin
+[FeliGoblinbadge]: https://img.shields.io/badge/FeliGoblin-GitHub-green?style=for-the-badge&logo=github&logoColor=white
+
+[developerslink]: https://github.com/jjjonesjr33/petlibro/discussions/56
+[developersbadge]: https://img.shields.io/badge/Support%20a%20Developer-❤️-black?style=for-the-badge
+
+---
   
-Petlibro uses the following measurement units for measuring pet feed, pet weight, and fountain water. Each has it's own integer ID used in the API. Our `Unit` class (`from .const import Unit`) should be utilised when working with Petlibro measurement units.  
+Petlibro uses the following measurement units for measuring pet feed, pet weight, and fountain water. Each has its own integer ID used in the API. Our `Unit` class (`from .const import Unit`) should be utilized when working with Petlibro measurement units.  
   
 - **Cups:** `ID: 1`  
 - **Ounces:** `ID: 2`  
@@ -41,7 +51,7 @@ class AirSmartFeeder(Device):
         self.max_feed_portions = 16 # max portions per feed  
 ```  
   
-Devices with standard portion values are pre-set within `devices/device.py`  
+Devices with standard portion values are preset within `devices/device.py`  
   
 Feed units are referenced in the API as `feedUnitType`.  
   
@@ -755,7 +765,7 @@ DEVICE_SENSOR_MAP = {
 ### Manual Feeding Number  
   
 When "**cups**" are selected as the unit for pet food, Petlibro splits them into fractional portion sizes such as ¹/₁₂th of a cup, ¹/₂₄th of a cup.  
-These portion sizes are difficult to represent in a number slider with human-readable states.  
+These portion sizes are difficult to represent in a number slider with human-readable values.  
   
 ```  
 ¹/₁₂ = 0.08333333333333  
