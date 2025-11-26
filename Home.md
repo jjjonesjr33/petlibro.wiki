@@ -15,13 +15,20 @@ This integration communicates with PetLibro's API to manage and monitor your dev
 ## Supported Devices
 
 The current integration supports the following devices:
-- **PetLibro Granary Smart Feeder** (**PLAF103**)
-- **PetLibro Granary Smart Camera Feeder** (**PLAF203**)
-- **PetLibro One RFID Smart Feeder** (**PLAF301**)
-- **PetLibro Polar Wet Food Feeder** (**PLAF109**)
-- **PetLibro Dockstream Smart Fountain** (**PLWF105**)
-- **PetLibro Dockstream RFID Smart Fountain** (**PLWF305**)
 
+### Feeders
+* Granary Smart Feeder (PLAF103) | Version 2
+* Space Smart Feeder (PLAF107)
+* Air Smart Feeder (PLAF108)
+* Polar Wet Food Feeder (PLAF109)
+* Granary Smart Camera Feeder (PLAF203)
+* One RFID Smart Feeder (PLAF301)
+
+### Fountains
+* Dockstream Smart Fountain (PLWF105)
+* Dockstream RFID Smart Fountain (PLWF305)
+* Dockstream 2 Smart Fountain | Plug-In Model (PLWF106) 
+* Dockstream 2 Smart Fountain | Cordless Model (PLWF116)
 
 We are continually working to expand support for more devices, and community contributions are always welcome.
 
