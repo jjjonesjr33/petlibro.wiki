@@ -146,6 +146,51 @@ Supports adding feeds to the schedule (maximum of 10 entries, limited by PetLibr
 <img width="567" height="456" alt="image" src="https://github.com/user-attachments/assets/b5a40c81-b61b-4b28-8107-01e03f3a7918" />
 
 ---
+
+## Alternative: Markdown Card (Legacy View)
+
+For users who previously used the custom markdown card created by [@yuejon](https://github.com/yuejon), you can continue using a similar layout with the updated PetLibro schedule format.
+
+This version also supports displaying **disabled feeds**.
+
+<img width="560" height="289" alt="image" src="https://github.com/user-attachments/assets/b15625c5-e424-4b6d-9a75-47c523b1b23e" />
+<details>
+```yaml
+type: markdown
+title: Jet's Feeding Schedule
+content: >-
+  <table width=100% border=0> <tr> <td align=center><b>Meal</b></td><td
+  align=center><b>Time</b></td><td align=center><b>Amount</b></td><td
+  align=center><b>Recurring</b></td><td align=center><b>Status</b></td></tr> {%
+  set schedule = state_attr('binary_sensor.jet_s_feeder_feeding_schedule',
+  'schedule') or [] %} {% for plan in schedule %} {% if plan.today == true %} {%
+  if plan.enabled == false %} <tr><td align=center><font color=#808080>{{
+  plan.label }}</font></td> <td align=center><font color=#808080>{{ plan.time
+  }}</font></td> <td align=center><font color=#808080>{{ plan.amount_g
+  }}g</font></td> <td align=center><font color=#808080><ha-icon
+  icon=mdi:repeat-off></ha-icon></font></td> <td align=center><font
+  color=#808080><ha-icon icon=mdi:cancel></ha-icon></font></td></tr> {% else %}
+  <tr><td align=center>{{ plan.label }}</td> <td align=center>{{ plan.time
+  }}</td> <td align=center>{{ plan.amount_g }}g</td> <td align=center> {% if
+  plan.recurring == true %}<font color=#4caf50><ha-icon
+  icon=mdi:repeat></ha-icon></font> {% else %}<font color=#fdd835><ha-icon
+  icon=mdi:repeat-once></ha-icon></font> {% endif %}</td> <td align=center> {%
+  if plan.state == 'dispensed' %}<font color=#4caf50><ha-icon
+  icon=mdi:check-circle-outline></ha-icon></font> {% elif plan.state ==
+  'to_be_skipped' %}<font color=#f37300><ha-icon
+  icon=mdi:debug-step-over></ha-icon></font> {% elif plan.state == 'skipped'
+  %}<font color=#f32d00><ha-icon icon=mdi:close-circle-outline></ha-icon></font>
+  {% elif plan.state == 'pending' %}<font color=#fdd835><ha-icon
+  icon=mdi:dots-horizontal-circle-outline></ha-icon></font> {% elif plan.state
+  == 'unknown' %}<font color=#808080><ha-icon
+  icon=mdi:help-circle-outline></ha-icon></font> {% else %}<font
+  color=#f44336><ha-icon icon=mdi:alert-circle-outline></ha-icon></font> {%
+  endif %}</td></tr> {% endif %} {% endif %} {% endfor %} </table>
+```
+</details>
+
+> Replace `binary_sensor.jet_s_feeder_feeding_schedule` with your own feeder's binary sensor.
+
 ## Configuration
 
 ### Main Options
@@ -201,3 +246,5 @@ display:
 Created by [Cristian Chelu](https://github.com/cristianchelu).
 
 PetLibro integration support and contributions by [C4-Dimitri](https://github.com/C4-Dimitri).
+
+Original markdown card concept by [yuejon](https://github.com/yuejon).
